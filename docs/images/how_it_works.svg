@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 716" width="760" height="716" role="img" aria-label="A finding is kept only if its quotes are really in the document, and a report is exported only if a person approves it." font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#59636e"/>
+    </marker>
+  </defs>
+  <rect width="760" height="716" rx="12" fill="#ffffff"/>
+  <rect x="48" y="12" width="232" height="44" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+  <text x="164" y="39" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Change request</text>
+  <rect x="480" y="12" width="232" height="44" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+  <text x="596" y="39" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Policy with 8 rules</text>
+  <rect x="48" y="104" width="232" height="62" rx="8" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="164" y="130" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Screen the text</text>
+  <text x="164" y="150" font-size="13" fill="#59636e" text-anchor="middle">hides likely instructions to an AI</text>
+  <rect x="16" y="204" width="728" height="290" rx="12" fill="none" stroke="#2a78d6" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="380" y="230" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Repeated for each rule</text>
+  <rect x="48" y="248" width="232" height="62" rx="8" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="164" y="274" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Find the evidence</text>
+  <text x="164" y="294" font-size="13" fill="#59636e" text-anchor="middle">the 3 best-matching sections</text>
+  <rect x="480" y="248" width="232" height="62" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+  <text x="596" y="274" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">AI model</text>
+  <text x="596" y="294" font-size="13" fill="#59636e" text-anchor="middle">gives a verdict and quotes</text>
+  <rect x="480" y="404" width="232" height="62" rx="8" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="596" y="430" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Are the quotes real?</text>
+  <text x="596" y="450" font-size="13" fill="#59636e" text-anchor="middle">compared word for word</text>
+  <rect x="48" y="404" width="232" height="62" rx="8" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="164" y="430" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Save the finding</text>
+  <text x="164" y="450" font-size="13" fill="#59636e" text-anchor="middle">and a question if needed</text>
+  <rect x="48" y="548" width="232" height="98" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+  <text x="164" y="592" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">A person decides</text>
+  <text x="164" y="612" font-size="13" fill="#59636e" text-anchor="middle">sees every quote and warning</text>
+  <rect x="480" y="536" width="232" height="54" rx="8" fill="#e8f1fc" stroke="#2a78d6" stroke-width="1.5"/>
+  <text x="596" y="558" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Report exported</text>
+  <text x="596" y="578" font-size="13" fill="#59636e" text-anchor="middle">if nothing has changed since</text>
+  <rect x="480" y="604" width="232" height="54" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+  <text x="596" y="636" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Nothing exported</text>
+  <polyline points="164,56 164,102" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <polyline points="596,56 596,202" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="606" y="134" font-size="13" fill="#1f2328" text-anchor="start">one rule at a time</text>
+  <polyline points="164,166 164,246" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="174" y="192" font-size="13" fill="#1f2328" text-anchor="start">screened text</text>
+  <polyline points="280,279 478,279" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="380" y="270" font-size="13" fill="#1f2328" text-anchor="middle">rule and evidence</text>
+  <polyline points="596,310 596,402" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="606" y="361" font-size="13" fill="#1f2328" text-anchor="start">draft verdict</text>
+  <polyline points="480,420 282,420" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="380" y="411" font-size="13" fill="#1f2328" text-anchor="middle">yes: verdict kept</text>
+  <polyline points="480,450 282,450" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="380" y="470" font-size="13" fill="#1f2328" text-anchor="middle">no: insufficient evidence</text>
+  <polyline points="164,466 164,546" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="174" y="526" font-size="13" fill="#1f2328" text-anchor="start">all 8 findings</text>
+  <polyline points="280,563 478,563" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="380" y="554" font-size="13" fill="#1f2328" text-anchor="middle">approves</text>
+  <polyline points="280,631 478,631" fill="none" stroke="#59636e" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="380" y="622" font-size="13" fill="#1f2328" text-anchor="middle">rejects</text>
+  <text x="380" y="698" font-size="13" fill="#59636e" text-anchor="middle">Every step, refusal and decision is recorded in a tamper-evident audit log</text>
+</svg>

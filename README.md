@@ -44,20 +44,9 @@ The verdict is correct, but the citation is incomplete because it leaves out the
 
 ## How it works
 
-```mermaid
-flowchart TD
-    A[Change request] --> B[Screen for text addressed to an AI]
-    B --> C[Retrieve the top 3 sections for each rule]
-    C --> D[LLM returns a verdict and citations in a fixed schema]
-    D --> E[Code checks each quote against its source section]
-    E -->|Quote or citation missing| F[Downgrade to insufficient_evidence]
-    E -->|Verified| G[Draft finding]
-    F --> G
-    G --> H[Draft follow-up question if needed]
-    H --> I{Named person approves?}
-    I -->|Yes| J[Export report]
-    I -->|No| K[Nothing exported]
-```
+<img src="docs/images/how_it_works.svg" width="760" alt="Diagram of one review. The change request is screened for instructions aimed at an AI. For each of the 8 policy rules, the 3 best-matching sections are found, and the AI model gives a verdict with quotes. Code checks that the quotes are real: if so, the verdict is kept, and if not, it becomes insufficient evidence. A person then approves or rejects all 8 findings. Only an approved and unchanged review is exported.">
+
+*The steps in blue are done by code. The AI model only gives verdicts and writes follow-up questions.*
 
 All of these steps run through audited tools, so refused actions are logged too. The model has no tool for recording a decision, and export needs both approval and unchanged findings.
 
