@@ -12,7 +12,8 @@ license = { text = "MIT" }
 dependencies = ["pydantic>=2.0", "pyyaml>=6.0"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0"]
+dev = ["pytest>=8.0", "mcp>=2.3,<3"]
+mcp = ["mcp>=2.3,<3"]
 embeddings = ["fastembed>=0.7"]
 claude = ["anthropic>=2.4,<3"]
 figures = ["matplotlib>=3.8"]
