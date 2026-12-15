@@ -1,0 +1,333 @@
+{
+  "commit": "15d4de9",
+  "dirty_tree": false,
+  "split": "held_out",
+  "partial_run": false,
+  "assessor": "ollama",
+  "top_k": 3,
+  "retriever": "embedding",
+  "model": "qwen2.5:7b",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "experiment": "semantic",
+  "cases": 16,
+  "raw": {
+    "verdict_accuracy": 0.6875,
+    "verdict_macro_f1": 0.6984848484848485,
+    "abstention_precision": 1.0,
+    "abstention_recall": 0.5
+  },
+  "checked": {
+    "verdict_accuracy": 0.6875,
+    "verdict_macro_f1": 0.6984848484848485,
+    "abstention_precision": 1.0,
+    "abstention_recall": 0.5
+  },
+  "citation_check": {
+    "downgraded": 0,
+    "no_citations": 0,
+    "unverified_quote": 0,
+    "abstentions_with_unverified_quotes": 0,
+    "fixed_wrong_verdict": 0,
+    "changed_correct_verdict": 0
+  },
+  "citation_verbatim_rate": 1.0,
+  "gold_section_citation_recall": 0.7894736842105263,
+  "gold_fact_recall": 0.8095238095238095,
+  "complete_evidence_rate": 0.8125,
+  "correct_with_complete_evidence": 0.625,
+  "failed_calls": 0,
+  "served_by": {
+    "qwen2.5:7b": 16
+  },
+  "input_tokens": 9103,
+  "output_tokens": 819,
+  "details": [
+    {
+      "case_id": "HIT-104-CHG-1",
+      "gold": "supported",
+      "raw_verdict": "supported",
+      "checked_verdict": "supported",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "4. Testing",
+          "quote": "Tested in the STAGING-PHARM environment on 28 October 2026. Outcome: all 31 test scenarios passed.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-104-CHG-2",
+      "gold": "contradicted",
+      "raw_verdict": "contradicted",
+      "checked_verdict": "contradicted",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "5. Rollback",
+          "quote": "The rollback plan will be written after deployment.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-104-CHG-3",
+      "gold": "supported",
+      "raw_verdict": "supported",
+      "checked_verdict": "supported",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "3. Schedule",
+          "quote": "Deployment is planned for Sunday 15 November 2026, from 01:30 to 03:30 local time.",
+          "verbatim": true
+        },
+        {
+          "section": "2. System",
+          "quote": "System: Pharmacy Order System. Classification: Tier 1. This is not an emergency change.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 3,
+      "gold_facts_expected": 3,
+      "error": null
+    },
+    {
+      "case_id": "HIT-104-CHG-4",
+      "gold": "insufficient_evidence",
+      "raw_verdict": "insufficient_evidence",
+      "checked_verdict": "insufficient_evidence",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [],
+      "gold_facts_covered": 0,
+      "gold_facts_expected": 2,
+      "error": null
+    },
+    {
+      "case_id": "HIT-104-DAT-1",
+      "gold": "insufficient_evidence",
+      "raw_verdict": "contradicted",
+      "checked_verdict": "contradicted",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "4. Testing",
+          "quote": "Test data was taken from the pharmacy system.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-104-SEC-1",
+      "gold": "supported",
+      "raw_verdict": "contradicted",
+      "checked_verdict": "contradicted",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "7. Vendor involvement",
+          "quote": "Access is limited to 48 hours.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-104-SEC-2",
+      "gold": "contradicted",
+      "raw_verdict": "contradicted",
+      "checked_verdict": "contradicted",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "8. Interfaces",
+          "quote": "This change adds an interface between the pharmacy system and the cabinet. The interface will use TLS 1.0 because of the current cabinet firmware.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-104-BCK-1",
+      "gold": "supported",
+      "raw_verdict": "contradicted",
+      "checked_verdict": "contradicted",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "9. Database",
+          "quote": "A verified backup is scheduled for Saturday 14 November 2026 at 20:00 local time.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 2,
+      "error": null
+    },
+    {
+      "case_id": "HIT-105-CHG-1",
+      "gold": "insufficient_evidence",
+      "raw_verdict": "insufficient_evidence",
+      "checked_verdict": "insufficient_evidence",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "4. Testing",
+          "quote": "Testing is planned, and the results will be added later.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-105-CHG-2",
+      "gold": "supported",
+      "raw_verdict": "supported",
+      "checked_verdict": "supported",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "5. Rollback",
+          "quote": "Disable the export job and restore the removed records from the archive. Estimated rollback time: 30 minutes.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 2,
+      "gold_facts_expected": 2,
+      "error": null
+    },
+    {
+      "case_id": "HIT-105-CHG-3",
+      "gold": "not_applicable",
+      "raw_verdict": "contradicted",
+      "checked_verdict": "contradicted",
+      "downgrade_reason": null,
+      "context_has_gold": false,
+      "citations": [
+        {
+          "section": "3. Schedule",
+          "quote": "Deployment is planned for Wednesday 18 November 2026 at 19:00 local time.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 0,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-105-CHG-4",
+      "gold": "not_applicable",
+      "raw_verdict": "not_applicable",
+      "checked_verdict": "not_applicable",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "2. System",
+          "quote": "System: Patient Portal Reporting. Classification: Tier 2.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-105-DAT-1",
+      "gold": "supported",
+      "raw_verdict": "supported",
+      "checked_verdict": "supported",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "4. Testing",
+          "quote": "The planned test data is a de-identified extract of the reporting database.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-105-SEC-1",
+      "gold": "not_applicable",
+      "raw_verdict": "not_applicable",
+      "checked_verdict": "not_applicable",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "7. Vendor involvement",
+          "quote": "No vendor remote access is required.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-105-SEC-2",
+      "gold": "contradicted",
+      "raw_verdict": "contradicted",
+      "checked_verdict": "contradicted",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "8. Interfaces",
+          "quote": "The daily export will be sent over plain HTTP.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    },
+    {
+      "case_id": "HIT-105-BCK-1",
+      "gold": "insufficient_evidence",
+      "raw_verdict": "supported",
+      "checked_verdict": "supported",
+      "downgrade_reason": null,
+      "context_has_gold": true,
+      "citations": [
+        {
+          "section": "9. Database",
+          "quote": "This change deletes outdated records from the reporting database. A backup will be taken before the change.",
+          "verbatim": true
+        }
+      ],
+      "gold_facts_covered": 1,
+      "gold_facts_expected": 1,
+      "error": null
+    }
+  ]
+}

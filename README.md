@@ -74,7 +74,7 @@ All of these steps run through audited tools, so refused actions are logged too.
 
 ## Results so far
 
-These are **development results** from 24 synthetic cases, using `qwen2.5:7b`. I chose the fixes after seeing these same cases, so the scores are optimistic. The 16 held-out cases haven't been run.
+These are results from 24 synthetic development cases and 16 held-out cases, using `qwen2.5:7b`. I chose the fixes after seeing the development cases, so those scores are optimistic. The held-out cases were run once, on frozen commit `15d4de9`. Their labels are the frozen `labels-v1` set, which hasn't had an independent review ([label decisions](docs/label_decisions.md)).
 
 ### Citation checks
 
@@ -83,13 +83,15 @@ These are **development results** from 24 synthetic cases, using `qwen2.5:7b`. I
   <img src="docs/images/citation_results_light.png" alt="Bar chart: accuracy after citation checks rose from 0.29 to 0.79, quotes found in the cited section from 0.82 to 0.96, and expected facts covered from 0.27 to 0.64." width="760">
 </picture>
 
-| Metric | Before schema constraints | After |
-|---|---:|---:|
-| Accuracy after citation checks | 0.29 | **0.79** |
-| Quotes found in the cited section | 0.82 | 0.96 |
-| Expected facts covered by citations | 0.27 | 0.64 |
+| Metric | Dev before | Dev after | Held-out (single run) |
+|---|---:|---:|---:|
+| Accuracy after citation checks | 0.29 | 0.79 | **0.69** (11/16) |
+| Quotes found in the cited section | 0.82 | 0.96 | 1.00 |
+| Expected facts covered by citations | 0.27 | 0.64 | 0.81 |
 
-The model's verdicts didn't change. It had often left out its evidence, so the checks were downgrading correct answers.
+"Before" and "after" are without and with schema constraints. On the dev cases the model's verdicts didn't change: it had often left out its evidence, so the checks were downgrading correct answers.
+
+On the held-out cases the citation check downgraded nothing: all 5 errors were wrong verdicts with valid citations, and 4 of the 5 wrongly said "contradicted". With 16 cases the approximate 95% interval is 0.44–0.86. The report is in [`eval/results/held_out_semantic.json`](eval/results/held_out_semantic.json).
 
 ### Who should control the workflow?
 
@@ -262,6 +264,16 @@ python -m reqtrace.bridge --shared-dir "C:/path/to/OneDrive/ReqTrace"
 
 Then follow the [Power Automate setup guide](docs/microsoft/power_automate.md) to build the flow, and [the agent page](docs/microsoft/copilot_agent.md) to recreate the policy agent.
 
+## Use it from another AI application
+
+An [MCP server](docs/mcp.md) lets other AI applications search the change requests and policy, and check that their quotes are real. It's read-only: there's no tool for approving or exporting, so a connected model can't do either.
+
+```bash
+python -m pip install -e ".[mcp,embeddings]"
+```
+
+In a first trial, the local model chose its own tools and handled 3 of 4 requests correctly. The [MCP guide](docs/mcp.md) covers the setup, the one it got wrong, and the limits.
+
 ## Repository layout
 
 ```text
@@ -284,7 +296,7 @@ docs/                    Scenario spec, guidelines, label decisions, results, an
 - Compare plain tool calling with LangGraph
 - Add a FastAPI service and Docker packaging
 - Write the governance pack: agent card, permission matrix, and risk register
-- Get an independent label review, then run the held-out cases once
+- Get an independent label review of `labels-v1`, and report any changed held-out label next to the single-run score rather than rescoring it
 
 ## Licence
 
